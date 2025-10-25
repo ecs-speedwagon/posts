@@ -1,0 +1,263 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+#searchContainer {
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+  text-align: center;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+#searchInput:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+#searchInput::placeholder {
+  color: #999;
+}
+
+
+#createPostForm {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin: 0 auto 2rem auto;
+  max-width: 600px;
+}
+
+#createPostForm input,
+#createPostForm textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+#createPostForm textarea {
+  min-height: 100px;
+  
+}
+
+#create {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#create:hover {
+  background: #0056b3;
+}
+
+
+#postsContainer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+.post {
+  background: white;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.post h2 {
+  background: #007bff;
+  color: white;
+  padding: 1rem;
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.post p {
+  padding: 1rem;
+  margin: 0;
+  color: #666;
+}
+
+.post p:first-of-type {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #007bff;
+}
+
+
+.editPostButton,
+.deletePostButton {
+  margin: 1rem;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.editPostButton {
+  background: #28a745;
+  color: white;
+}
+
+.editPostButton:hover {
+  background: #218838;
+}
+
+.deletePostButton {
+  background: #dc3545;
+  color: white;
+}
+
+.deletePostButton:hover {
+  background: #c82333;
+}
+
+
+.commentsContainer {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.commentsContainer h3 {
+  color: #495057;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+
+.commentsContainer ul {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+
+.commentsContainer li {
+  background: white;
+  padding: 0.8rem;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  border-left: 3px solid #007bff;
+}
+
+.commentsContainer li div {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+
+.commentsContainer button {
+  margin-right: 0.5rem;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 3px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.commentsContainer button[data-action="deleteComment"] {
+  background: #dc3545;
+  color: white;
+}
+
+.commentsContainer button[data-action="deleteComment"]:hover {
+  background: #c82333;
+}
+
+.commentsContainer button[data-action="editComment"] {
+  background: #ffc107;
+  color: #212529;
+}
+
+.commentsContainer button[data-action="editComment"]:hover {
+  background: #e0a800;
+}
+
+
+.createCommentForm {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.commentInput {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.createCommentForm button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.createCommentForm button:hover {
+  background: #0056b3;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  #createPostForm {
+    padding: 1.5rem;
+  }
+  
+  .createCommentForm {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .createCommentForm button {
+    margin-top: 10px;
+  }
+}

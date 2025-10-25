@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/main.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+  </head>
+  <body>
+    <h1>Blog</h1>
+    
+    <div id="searchContainer">
+      <input type="text" id="searchInput" placeholder="Post title" />
+    </div>
+    
+    <form id="createPostForm">
+      <input type="text" id="titleInput" placeholder="Title" required />
+      <textarea id="contentInput" placeholder="Content" required></textarea>
+      <button type="submit" id="create">Create</button>
+    </form>
+    <div id="postsContainer"></div>
+  </body>
+</html>
